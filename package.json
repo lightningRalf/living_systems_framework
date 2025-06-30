@@ -1,0 +1,32 @@
+{
+  "name": "living-systems-framework",
+  "version": "3.0.0",
+  "description": "AI Society First Architecture - Living Systems Framework",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "bun run build && bun dist/index.js",
+    "build": "bun build ./src/index.ts --outdir ./dist --target node",
+    "dev": "bun run src/index.ts",
+    "test": "bun test",
+    "lint": "biome check src/",
+    "format": "biome format src/ --write",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "ai-society",
+    "living-systems",
+    "autonomous-agents",
+    "collective-intelligence"
+  ],
+  "author": "AI Society",
+  "license": "MIT",
+  "dependencies": {
+    "typescript": "^5.0.0",
+    "@anthropic-ai/claude-code": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@biomejs/biome": "^1.5.0"
+  }
+}
