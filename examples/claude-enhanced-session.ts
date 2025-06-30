@@ -130,7 +130,7 @@ async function runEnhancedSession() {
   console.log('\n📊 Final Claude Stats:', society.getClaudeStats());
   
   // Set up interactive commands
-  const readline = require('readline');
+  const readline = await import('readline');
   const rl = readline.createInterface({
     input: process.stdin,
     output: process.stdout,
@@ -215,6 +215,5 @@ async function runEnhancedSession() {
   });
 }
 
-if (require.main === module) {
-  runEnhancedSession().catch(console.error);
-}
+// Run the enhanced session
+runEnhancedSession().catch(console.error);

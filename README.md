@@ -6,6 +6,10 @@ An experimental framework where an AI Society serves as the primary architects, 
 
 This project implements a revolutionary approach where AI collectives construct their own environments while maintaining human guidance and ethical alignment. Rather than humans building systems for AI, we establish conditions for AI societies to emerge and build infrastructure that benefits humanity.
 
+## 🚀 Current Phase: Building Autonomous Cells
+
+The AI Society is currently in **Phase 1** of a 10-phase plan, focusing on creating **Autonomous Cells** - self-contained units that can sense, decide, act, learn, and collaborate. These cells are the fundamental building blocks for the entire living system.
+
 ## Key Features
 
 - **Autonomous AI Society**: Self-organizing collective of specialized AI agents
@@ -91,18 +95,37 @@ const result = await orchestrator.orchestrateTask({
 living_systems_framework/
 ├── src/
 │   ├── agents/founding/          # Base agent implementations
+│   ├── cells/                    # Autonomous cell architecture (Phase 1)
+│   │   ├── core/                 # Cell types, state machine, interfaces
+│   │   ├── sensors/              # Environmental awareness
+│   │   ├── actuators/            # Action capabilities
+│   │   ├── decision/             # Decision engines
+│   │   ├── learning/             # Learning and evolution
+│   │   └── collaboration/        # Inter-cell protocols
 │   ├── communication/            # Message bus and protocols
 │   ├── persistence/              # Memory and knowledge persistence
 │   ├── core/                     # Bootstrap and initialization
 │   └── integrations/claude-sdk/  # Claude SDK integration
 ├── examples/                     # Example usage scenarios
-├── docs/adr/                     # Architecture Decision Records
+├── docs/
+│   ├── adr/                      # Architecture Decision Records
+│   └── PHASE_1_AUTONOMOUS_CELL.md # Current phase plan
 └── data/                         # Persistent storage (gitignored)
 ```
 
 ## Development
 
+### Prerequisites
+
+- [Bun](https://bun.sh/) runtime
+- [mise](https://mise.jdx.dev/) for version management (optional but recommended)
+
+### Setup
+
 ```bash
+# Install dependencies
+bun install
+
 # Type checking
 bun run typecheck
 

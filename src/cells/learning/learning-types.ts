@@ -442,5 +442,5 @@ export interface MemoryStats {
   important: number;
   patterns: number;
   capacity: number;
-  utilizatio​n: number;
+  utilization: number;
 }

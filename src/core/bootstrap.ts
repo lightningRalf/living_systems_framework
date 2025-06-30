@@ -31,6 +31,7 @@ export interface AISociety {
   sendMessage(message: AgentMessage): Promise<void>;
   executeProtocol(pattern: string, context: any): Promise<any>;
   getStatus(): AISocietyStatus;
+  assignFirstTask(): Promise<void>;
 }
 
 export interface AISocietyStatus {
@@ -91,10 +92,6 @@ export class AISocietyBootstrap {
       async start() {
         this.active = true;
         console.log('✨ AI Society is now active!');
-        
-        if (this.config.firstTask) {
-          await this.assignFirstTask();
-        }
       },
       
       async stop() {

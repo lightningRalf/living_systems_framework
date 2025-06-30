@@ -73,7 +73,7 @@ async function main() {
     console.log('\n💭 AI Society is now working autonomously...');
     console.log('You can guide them with messages or let them work.');
     
-    setupHumanInterface(society);
+    await setupHumanInterface(society);
     
     process.on('SIGINT', async () => {
       console.log('\n\n👋 Ending AI Society session...');
@@ -87,7 +87,7 @@ async function main() {
   }
 }
 
-function setupHumanInterface(society: AISociety) {
+async function setupHumanInterface(society: AISociety) {
   console.log(`
   ╔═══════════════════════════════════════════════════════════════╗
   ║                    Human Guidance Interface                    ║
@@ -101,7 +101,7 @@ function setupHumanInterface(society: AISociety) {
   ╚═══════════════════════════════════════════════════════════════╝
   `);
   
-  const readline = require('readline');
+  const readline = await import('readline');
   const rl = readline.createInterface({
     input: process.stdin,
     output: process.stdout,
@@ -168,6 +168,5 @@ function setupHumanInterface(society: AISociety) {
   });
 }
 
-if (require.main === module) {
-  main().catch(console.error);
-}
+// Run main function
+main().catch(console.error);

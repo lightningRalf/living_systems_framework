@@ -13,6 +13,7 @@ An Architecture Decision Record captures an important architectural decision mad
 3. [ADR-003: Persistence and Memory](./003-persistence-and-memory.md) - Memory and knowledge persistence architecture
 4. [ADR-004: Communication Protocols](./004-communication-protocols.md) - Inter-agent communication patterns
 5. [ADR-005: Ethical Governance](./005-ethical-governance.md) - Ethical framework and governance model
+6. [ADR-006: Autonomous Cell Architecture](./006-autonomous-cell-architecture.md) - Design of autonomous cells as fundamental building blocks
 
 ## ADR Template
 
